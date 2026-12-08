@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Yunora - Curated journeys, stays, and Chinese wellness experiences across China. Guided tours in Beijing, Shanghai, Chengdu, and Guilin, Traditional Chinese Medicine care, hotels, flights, and Chinese EV and SUV rentals.">
+    <meta name="keywords" content="China travel, Beijing and Shanghai tours, Guilin and Zhangjiajie trips, Traditional Chinese Medicine China, hotels in China, Chinese electric car rental, China flights">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "Yunora",
+      "description": "Travel, accommodation, and Traditional Chinese Medicine coordination agency operating across China.",
+      "url": "https://example.com",
+      "telephone": "+861000000000",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Beijing",
+        "addressCountry": "CN"
+      }
+    }
+    </script>
+
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="2 days">
+    <meta name="geo.region" content="CN">
+    <meta name="geo.placename" content="Beijing">
+
+    <title>Yunora | Travel &amp; Stays in China</title>
+    <link rel="icon" href="logo.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-matte-charcoal">
+
+    <header class="glass-header fixed top-0 w-full z-50 py-3 px-5 md:px-12 transition-all">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#home" class="flex items-center gap-2.5 text-xl font-extrabold tracking-tight" style="color: var(--primary);">
+                <img src="logo.png" alt="Yunora logo" class="site-logo">
+                <span>Yunora</span>
+            </a>
+            <nav class="hidden md:flex gap-7 text-base font-medium">
+                <a href="#home" class="hover:text-deep-red transition" style="color: var(--text);">Home</a>
+                <a href="#tours" class="hover:text-deep-red transition" style="color: var(--text);">Tours</a>
+                <a href="#medical" class="hover:text-deep-red transition" style="color: var(--text);">TCM Care</a>
+                <a href="#hotels" class="hover:text-deep-red transition" style="color: var(--text);">Hotels</a>
+                <a href="#flights" class="hover:text-deep-red transition" style="color: var(--text);">Flights</a>
+                <a href="#cars" class="hover:text-deep-red transition" style="color: var(--text);">Car Rentals</a>
+                <a href="#contact" class="hover:text-deep-red transition" style="color: var(--text);">Contact</a>
+            </nav>
+            <div class="md:hidden text-2xl cursor-pointer" id="mobile-menu-btn" style="color: var(--text);">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu-overlay" id="mobile-overlay"></div>
+
+    <div class="mobile-sidebar" id="mobile-sidebar">
+        <div class="close-btn" id="mobile-close-btn"><i class="fas fa-times"></i></div>
+        <a href="#home">Home</a>
+        <a href="#tours">Tours</a>
+        <a href="#medical">TCM Care</a>
+        <a href="#hotels">Hotels</a>
+        <a href="#flights">Flights</a>
+        <a href="#cars">Car Rentals</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <main class="pt-28 md:pt-32 overflow-hidden">
+        <section id="home" class="container mx-auto px-5 md:px-12 py-6 section-fade">
+            <div class="hero-bg-china rounded-2xl overflow-hidden shadow-2xl">
+                <div class="flex flex-col lg:flex-row items-center justify-between p-8 md:p-12">
+                    <div class="flex-1 text-left z-10">
+                        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight text-white">Discover China <span class="text-white">with Yunora</span></h1>
+                        <p class="text-gray-200 text-lg md:text-xl mt-5">Guided trips across Beijing, Shanghai, Chengdu, and Guilin, Traditional Chinese Medicine care, stays, and Chinese EV rentals.</p>
+                        <div class="mt-8 flex flex-wrap gap-4 justify-start">
+                            <a href="#booking-section" class="btn-primary px-7 py-3 rounded-xl text-white font-bold inline-block shadow-lg">Book Now <i class="fas fa-arrow-right ml-2"></i></a>
+                            <a href="#tours" class="hero-explore-btn px-7 py-3 rounded-xl text-white font-medium transition">Explore Tours</a>
+                        </div>
+                    </div>
+                    <div class="flex-1 hidden lg:block"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-5 md:px-12 py-16 section-fade" id="stats-section">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="premium-card p-6">
+                    <div class="stat-number" id="tripsCounter">0</div>
+                    <div class="text-lg font-bold mt-2" style="color: var(--primary);"><i class="fas fa-route mr-1"></i> Organized Trips</div>
+                </div>
+                <div class="premium-card p-6">
+                    <div class="stat-number" id="clientsCounter">0</div>
+                    <div class="text-lg font-bold mt-2" style="color: var(--primary);"><i class="fas fa-user-friends mr-1"></i> Happy Travelers</div>
+                </div>
+                <div class="premium-card p-6">
+                    <div class="stat-number" id="destinationsCounter">0</div>
+                    <div class="text-lg font-bold mt-2" style="color: var(--primary);"><i class="fas fa-map-marked-alt mr-1"></i> China Cities</div>
+                </div>
+                <div class="premium-card p-6">
+                    <div class="stat-number" id="yearsCounter">0</div>
+                    <div class="text-lg font-bold mt-2" style="color: var(--primary);"><i class="fas fa-medal mr-1"></i> Years Experience</div>
+                </div>
+            </div>
+        </section>
+
+        <div id="tours" class="category-section section-fade container mx-auto px-5 md:px-12 py-6 mt-4">
+            <h2 class="text-3xl font-bold pl-2 border-l-4 border-deep-red inline-block mb-8"><i class="fas fa-umbrella-beach mr-3 text-deep-red"></i> China Tours</h2>
+            <div id="tours-container"></div>
+        </div>
+
+        <div id="medical" class="category-section section-fade container mx-auto px-5 md:px-12 py-6 mt-4">
+            <h2 class="text-3xl font-bold pl-2 border-l-4 border-deep-red inline-block mb-8"><i class="fas fa-stethoscope mr-3 text-deep-red"></i> Traditional Chinese Medicine</h2>
+            <div id="medical-container"></div>
+        </div>
+
+        <div id="hotels" class="category-section section-fade container mx-auto px-5 md:px-12 py-6 mt-4">
+            <h2 class="text-3xl font-bold pl-2 border-l-4 border-deep-red inline-block mb-8"><i class="fas fa-hotel mr-3 text-deep-red"></i> China Hotels</h2>
+            <div id="hotels-container"></div>
+        </div>
+
+        <div id="apartments" class="category-section section-fade container mx-auto px-5 md:px-12 py-6 mt-4">
+            <h2 class="text-3xl font-bold pl-2 border-l-4 border-deep-red inline-block mb-8"><i class="fas fa-building mr-3 text-deep-red"></i> City Apartments</h2>
+            <div id="apartments-container"></div>
+        </div>
+
+        <div id="cottages" class="category-section section-fade container mx-auto px-5 md:px-12 py-6 mt-4">
+            <h2 class="text-3xl font-bold pl-2 border-l-4 border-deep-red inline-block mb-8"><i class="fas fa-campground mr-3 text-deep-red"></i> Mountain Cabins &amp; Guesthouses</h2>
+            <div id="cottages-container"></div>
+        </div>
+
+        <div id="flights" class="category-section section-fade container mx-auto px-5 md:px-12 py-6 mt-4">
+            <h2 class="text-3xl font-bold pl-2 border-l-4 border-deep-red inline-block mb-8"><i class="fas fa-plane-departure mr-3 text-deep-red"></i> Flight Booking</h2>
+            <div id="flights-container"></div>
+        </div>
+
+        <div id="cars" class="category-section section-fade container mx-auto px-5 md:px-12 py-6 mt-4">
+            <h2 class="text-3xl font-bold pl-2 border-l-4 border-deep-red inline-block mb-8"><i class="fas fa-car mr-3 text-deep-red"></i> Chinese Car &amp; EV Rentals</h2>
+            <div id="cars-container"></div>
+        </div>
+
+        <section id="booking-section" class="container mx-auto px-5 md:px-12 py-16 md:py-20 section-fade" aria-labelledby="booking-title">
+            <div class="premium-card booking-panel max-w-4xl mx-auto">
+                <div class="booking-heading">
+                    <div class="booking-heading-copy">
+                        <h3 id="booking-title">Instant Booking Request</h3>
+                        <p class="booking-description">Share a few details about your plans. Our team will follow up with you.</p>
+                    </div>
+                </div>
+
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-field">
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="phone">Phone number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Include country code" autocomplete="tel" required>
+                    </div>
+                    <div class="form-field form-field-wide">
+                        <label for="tripDate">Preferred date</label>
+                        <input type="date" id="tripDate" name="tripDate" required>
+                    </div>
+                    <div class="form-field form-field-wide">
+                        <label for="message">Trip or service details <span>(optional)</span></label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us the city, service, vehicle type, number of travelers, or any preferences..."></textarea>
+                    </div>
+                    <button type="submit" class="booking-submit form-field-wide">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        <span>Send via WhatsApp</span>
+                        <i class="fas fa-arrow-up-right-from-square booking-submit-arrow" aria-hidden="true"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section id="contact" class="container mx-auto px-5 md:px-12 py-12 section-fade border-t border-gray-200 mt-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="text-center md:text-left">
+                    <div class="flex items-center justify-center md:justify-start gap-2 text-lg font-extrabold mb-2" style="color: var(--primary);">
+                        <i class="fas fa-compass text-xl"></i>
+                        <span>Yunora</span>
+                    </div>
+                    <p class="text-secondary" style="color: var(--text-secondary);">Beijing &amp; Shanghai — Support available daily</p>
+                </div>
+                <div class="flex gap-5">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f text-xl"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram text-xl"></i></a>
+                    <a href="#" class="social-icon" aria-label="TikTok"><i class="fab fa-tiktok text-xl"></i></a>
+                </div>
+            </div>
+            <div class="text-center text-sm mt-10" style="color: var(--text-secondary);">© 2026 Yunora - All rights reserved</div>
+        </section>
+    </main>
+
+    
+    <a href="https://github.com/tahmina-devv" class="site-credit" target="_blank" rel="noopener noreferrer">made by tahmina</a>
+
+    <a href="#booking-section" class="floating-wa flex items-center gap-2 text-white font-bold"><i class="fab fa-whatsapp text-2xl"></i><span class="hidden sm:inline">WhatsApp</span></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
